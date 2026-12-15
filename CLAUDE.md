@@ -648,3 +648,8 @@ Repo de profil `zTatoune/zTatoune` (README affiché sur github.com/zTatoune) : *
 - [ ] Monter un homelab (puis on pourra l'ajouter au site)
 - [ ] Créer un compte Root-Me, participer au FCSC ou au 404CTF (puis les ajouter dans « Terrain d'entraînement »)
 - [ ] Choisir la certification TryHackMe, puis renseigner `certification.name` (la SAL1, analyste SOC, est la plus proche du DFIR/SOC ; la PT1 est offensive)
+
+## Cerveau (second cerveau de Tatoune)
+
+- Au début d'une session : lire `wiki/index.md` du cerveau (`D:\Cerveau` sur le PC, ou le dépôt `zTatoune/cerveau` en cloud), puis seulement les pages utiles : la fiche de ce projet (`wiki/projets/Portfolio/Portfolio.md`), `wiki/moi/Erreurs à éviter.md`, et pour un site `wiki/moi/Mes règles de design web.md`.
+- À la fin d'une session qui a pris des décisions : ajouter une ligne datée dans la fiche du projet (Journal / Décisions) et dans `wiki/log.md`. Ne jamais écrire dans `raw/`, `notes/` ni `prive/`.
