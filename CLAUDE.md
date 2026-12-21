@@ -121,7 +121,7 @@ Tout le texte modifiable sans toucher au code.
 - Email : `ethan.bacquier@gmail.com` (bouton copier + mailto)
 - Discord : `tatoune` (bouton « copier le pseudo », pas d'URL)
 - GitHub : https://github.com/zTatoune (compte renommé `TatouneYnov` → `zTatoune` le 11/11 ; GitHub redirige les repos, pas l'ancienne page de profil)
-- LinkedIn : https://www.linkedin.com/in/ethan-bacquier
+- LinkedIn : https://www.linkedin.com/in/ethan-bacquier-757bb8457
 - TryHackMe : https://tryhackme.com/p/.Tatoune
 - Hack The Box : https://app.hackthebox.com/users/2165775
 - Instagram : https://www.instagram.com/ethan.bcqr/ → **uniquement** dans le bloc « Hors des cours » (ex-« Hors écran », renommé le 11/11)

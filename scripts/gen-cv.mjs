@@ -56,7 +56,7 @@ h1 { font-size: 22pt; font-weight: 800; letter-spacing: -0.02em; line-height: 1.
 .goal { font-weight: 600; margin-top: 1.6mm; }
 .detail { color: #333; }
 .practical { color: #333; }
-.contact { margin-top: 1.6mm; color: #222; }
+.contact { margin-top: 1.6mm; color: #222; font-size: 8.6pt; white-space: nowrap; }
 .contact span + span::before { content: ' · '; }
 .contact a, .sub a { color: #1a4fb8; text-decoration: underline; text-underline-offset: 1.5px; }
 section { margin-top: 2.5mm; }
@@ -143,7 +143,8 @@ h3 { font-size: 9.9pt; font-weight: 700; letter-spacing: -0.01em; line-height: 1
 .date { font-weight: 700; color: var(--accent); font-size: 8.4pt; white-space: nowrap; }
 .sub { color: var(--muted); font-size: 8.4pt; }
 aside { background: var(--card); border: 0.6pt solid var(--edge); border-radius: 4.5mm; padding: 4.2mm 4mm; align-self: start; box-shadow: 0 1mm 4mm rgb(40 20 80 / .06); }
-.contact li { word-break: break-word; }
+.contact li { white-space: nowrap; }
+.contact a { font-size: 7.5pt; letter-spacing: -0.015em; }
 .contact li + li { margin-top: 0.9mm; }
 .contact li::before { content: '↗'; color: var(--accent); font-weight: 700; margin-right: 1.6mm; }
 .contact li.city::before { content: '●'; font-size: 6pt; vertical-align: 1px; }
