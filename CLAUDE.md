@@ -31,7 +31,7 @@ Ancien plan : bilingue FR/EN, hero en graphe réseau, write-ups CTF, terminal in
 
 ## 2. Stack technique
 
-- **Vite 6 + React 18 + TypeScript** (Vite 6.4.4 : versions antérieures signalées par `npm audit`)
+- **Vite 6 + React 18 + TypeScript** (Vite 6.4.6 : versions antérieures signalées par `npm audit`)
 - **Three.js** via `@react-three/fiber` + `@react-three/drei`
 - **Physique** : `@react-three/rapier` (bulles projets). Module et WebAssembly préchargés pendant l'écran de chargement (`src/lib/warm.ts`)
 - **Animation** : GSAP + ScrollTrigger (système principal et unique pour le DOM)
